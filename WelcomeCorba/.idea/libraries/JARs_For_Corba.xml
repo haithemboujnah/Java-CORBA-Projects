@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="JARs-For-Corba">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../JARs-For-Corba" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../../JARs-For-Corba" recursive="false" />
+  </library>
+</component>

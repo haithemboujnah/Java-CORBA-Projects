@@ -1,0 +1,16 @@
+module GradeManagementModule
+{
+    struct SubjectGrade {
+        string subject;
+        double grade;
+    };
+
+    typedef sequence<SubjectGrade> SubjectGrade;
+
+    interface GradeManagement
+    {
+        double getStudentGrade(in long StudentID, in string SubjectName);
+        void setStudentGrade(in long StudentID, in string SubjectName, in double grade);
+        SubjectGrade getGrades(in long studentID);
+    };
+};

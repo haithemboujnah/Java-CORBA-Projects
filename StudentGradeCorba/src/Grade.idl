@@ -1,0 +1,7 @@
+module GradeModule
+{
+    interface Grade
+    {
+        double getStudentGrade(in long StudentID, in string SubjectName);
+    };
+};
